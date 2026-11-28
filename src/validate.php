@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+//each fuction we make it check one tull and return bool without side effect
 function validate_required(string $v): bool
 {
    return trim($v) !== '';
